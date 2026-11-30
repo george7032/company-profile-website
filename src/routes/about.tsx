@@ -43,7 +43,7 @@ function AboutPage() {
       <section className="company-details" aria-labelledby="company-details-title">
         <p className="eyebrow" id="company-details-title">Company details</p>
         <div className="company-details-grid">
-          <ContactItem icon={UserRound} label="Founder and CEO">George Kimani</ContactItem>
+          <ContactItem icon={UserRound} label="Founder and CEO">Ian Kariuki</ContactItem>
           <ContactItem icon={Phone} label="Phone / WhatsApp">
             <a href="tel:+254115339092">+254 115 339 092</a>
           </ContactItem>
