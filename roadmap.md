@@ -1,1 +1,5 @@
 - [x] Expand the home page with corporate company details while keeping the existing opening unchanged.
+- [ ] Add factual company background and team detail to the About page.
+- [ ] Expand service descriptions with the delivery and ongoing support details.
+- [ ] Add practical feature detail for Tenant Management and TicketPoint systems.
+- [ ] Expand Contact page guidance and keep the named contact consistent.
