@@ -117,7 +117,7 @@
 }
 
 .profile-frame { min-height: 100vh; overflow: clip; }
-.site-header, .site-footer, .profile-page-content { width: min(100% - 56px, 1160px); margin-inline: auto; }
+.site-header, .profile-page-content { width: min(100% - 56px, 1160px); margin-inline: auto; }
 .site-header { padding-top: 24px; }
 .site-header-inner { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
 .brand-lockup { display: inline-flex; align-items: center; gap: 12px; min-width: 0; }
@@ -132,11 +132,31 @@
 .header-rule { min-height: 36px; border-bottom: 1px solid var(--border); display: flex; align-items: flex-start; justify-content: flex-end; }
 .header-section-label { color: var(--muted-foreground); font-size: 11px; font-weight: 800; letter-spacing: 0.12em; }
 .profile-page-content { min-height: calc(100vh - 185px); }
-.site-footer { padding: 20px 0 26px; display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted-foreground); font-size: 11px; font-weight: 700; }
-.footer-site-link { overflow-wrap: anywhere; }
-.footer-page-nav { display: flex; align-items: center; gap: 12px; }
-.footer-page-count { min-width: 52px; text-align: center; font-size: 11px; letter-spacing: 0.08em; }
+.site-footer { width: 100%; margin-top: 40px; padding: 44px max(28px, calc((100% - 1160px) / 2)) 18px; background: var(--night); color: var(--night-foreground); font-size: 11px; }
+.footer-main { display: grid; grid-template-columns: 1.2fr 0.95fr 0.85fr; gap: 50px; }
+.footer-brand-lockup { display: inline-flex; align-items: center; gap: 12px; }
+.footer-brand-lockup img { width: 48px; height: 46px; padding: 3px; border-radius: 4px; background: var(--card); object-fit: contain; }
+.footer-brand-lockup span { display: grid; gap: 4px; }
+.footer-brand-lockup strong { font-size: 13px; font-weight: 800; }
+.footer-brand-lockup small { color: var(--night-muted); font-size: 9px; font-weight: 700; }
+.footer-brand > p { max-width: 310px; margin: 16px 0 0; color: var(--night-muted); font-size: 12px; line-height: 1.65; }
+.footer-heading { margin: 2px 0 15px; color: var(--night-muted); font-size: 10px; font-weight: 800; text-transform: uppercase; }
+.footer-contact { display: grid; align-content: start; justify-items: start; gap: 11px; }
+.footer-contact a { overflow-wrap: anywhere; color: var(--night-foreground); font-size: 11px; font-weight: 600; }
+.footer-contact a:hover, .footer-social-link:hover { color: var(--primary); }
+.footer-social-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+.footer-social-link { display: inline-flex; align-items: center; gap: 8px; color: var(--night-foreground); font-size: 11px; font-weight: 700; transition: color 160ms ease; }
+.footer-social-link svg { width: 16px; height: 16px; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 32px; padding-top: 14px; border-top: 1px solid color-mix(in oklab, var(--night-foreground) 16%, transparent); color: var(--night-muted); font-size: 10px; font-weight: 700; }
+.footer-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+.footer-page-nav { display: flex; align-items: center; gap: 12px; margin-right: 68px; }
+.footer-page-count { min-width: 52px; text-align: center; font-size: 11px; }
 .page-arrow { width: 34px; height: 34px; color: var(--muted-foreground); }
+.site-footer .page-arrow { color: var(--night-muted); }
+.site-footer .page-arrow:hover { color: var(--night-foreground); }
+.whatsapp-float { position: fixed; z-index: 20; right: 24px; bottom: 24px; width: 58px; height: 58px; border: 0; border-radius: 50%; background: var(--brand-green); color: var(--primary-foreground); box-shadow: var(--shadow-soft); }
+.whatsapp-float:hover { background: color-mix(in oklab, var(--brand-green) 86%, var(--ink)); color: var(--primary-foreground); }
+.whatsapp-float svg { width: 27px; height: 27px; }
 .page-progress { height: 4px; width: 100%; background: var(--primary); }
 
 .content-page { padding: 44px 0 68px; }
@@ -419,7 +439,7 @@
 }
 
 @media (max-width: 700px) {
-  .site-header, .site-footer, .profile-page-content { width: min(100% - 36px, 1160px); }
+  .site-header, .profile-page-content { width: min(100% - 36px, 1160px); }
   .site-header { padding-top: 15px; }
   .site-header-inner { min-height: 56px; gap: 8px; }
   .brand-mark { width: 42px; height: 40px; }
@@ -439,8 +459,10 @@
   .page-watermark { top: 0; font-size: 100px; opacity: 0.55; }
   .page-lead { margin-top: 17px; font-size: 17px; }
   .eyebrow { font-size: 10px; }
-  .site-footer { align-items: flex-start; font-size: 9px; }
-  .footer-page-nav { gap: 5px; }
+  .footer-main { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { margin-top: 24px; }
+  .footer-page-nav { gap: 5px; margin-right: 0; }
   .page-arrow { width: 30px; height: 30px; }
   .footer-page-count { min-width: 42px; font-size: 9px; }
   .cover-page { min-height: 680px; padding: 24px 0 20px; }
@@ -503,7 +525,7 @@
   .trusted-item { min-height: 160px; }
   .workflow-grid { grid-template-columns: 1fr; }
   .cover-title { font-size: 42px; }
-  .footer-site-link { max-width: 170px; }
+  .footer-legal { gap: 6px 12px; }
 }
 
 @media (max-width: 900px) {
@@ -514,6 +536,14 @@
 }
 
 @media (max-width: 700px) {
+  .site-footer { margin-top: 26px; padding: 32px 18px 16px; }
+  .footer-main { grid-template-columns: 1fr; gap: 24px; }
+  .footer-brand { grid-column: auto; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; gap: 10px; margin-top: 24px; }
+  .footer-page-nav { gap: 5px; }
+  .footer-page-count { min-width: 42px; font-size: 9px; }
+  .page-arrow { width: 30px; height: 30px; }
+  .whatsapp-float { right: 16px; bottom: 16px; width: 54px; height: 54px; }
   .home-corporate-section { padding: 40px 0; }
   .home-section-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin-bottom: 21px; }
   .home-section-heading h2, .home-sector-intro h2, .home-contact-copy h2 { font-size: 26px; }

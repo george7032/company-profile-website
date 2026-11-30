@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Menu, X, type LucideIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, Facebook, Instagram, Linkedin, Menu, Music2, X, type LucideIcon } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { coverPage, pageForPath, profilePages, type ProfilePage } from "@/lib/profile-site-data";
@@ -12,6 +12,13 @@ const primaryLinks = [
   { label: "Services", to: "/services" },
   { label: "Systems", to: "/systems" },
   { label: "Contact", to: "/contact" },
+] as const;
+
+const footerSocialLinks = [
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/zebnextechsolutions", icon: Linkedin },
+  { label: "Facebook", href: "https://www.facebook.com/zebnextechsolutions", icon: Facebook },
+  { label: "Instagram", href: "https://www.instagram.com/zebnextechsolutions/", icon: Instagram },
+  { label: "TikTok", href: "https://www.tiktok.com/@zebnextechsolutions", icon: Music2 },
 ] as const;
 
 export function ProfileFrame({ children }: { children: ReactNode }) {
@@ -81,17 +88,58 @@ export function ProfileFrame({ children }: { children: ReactNode }) {
       <div className="profile-page-content">{children}</div>
 
       <footer className="site-footer">
-        <a href="https://www.zebnextechsolutions.co.ke" className="footer-site-link">
-          www.zebnextechsolutions.co.ke
-        </a>
-        <div className="footer-page-nav" aria-label="Profile page navigation">
-          {previousPage ? <PageArrow page={previousPage} direction="previous" /> : <span />}
-          <span className="footer-page-count">
-            {String(page.number).padStart(2, "0")} / 16
-          </span>
-          {nextPage ? <PageArrow page={nextPage} direction="next" /> : <span />}
+        <div className="footer-main">
+          <div className="footer-brand">
+            <Link to="/" className="footer-brand-lockup" aria-label="Zebnex Tech Solutions home">
+              <img src={profileAssets.logo.url} alt="" />
+              <span>
+                <strong>Zebnex Tech Solutions</strong>
+                <small>Management systems · Websites · AI agents</small>
+              </span>
+            </Link>
+            <p>Dependable technology for businesses and institutions, wherever they operate.</p>
+          </div>
+
+          <div className="footer-contact">
+            <p className="footer-heading">Contact</p>
+            <a href="tel:+254115339092">+254 115 339 092</a>
+            <a href="mailto:info@zebnextechsolutions.co.ke">info@zebnextechsolutions.co.ke</a>
+            <a href="https://www.zebnextechsolutions.co.ke" target="_blank" rel="noreferrer">zebnextechsolutions.co.ke</a>
+          </div>
+
+          <div className="footer-social">
+            <p className="footer-heading">Follow Zebnex</p>
+            <div className="footer-social-links">
+              {footerSocialLinks.map(({ label, href, icon: Icon }) => (
+                <a key={label} href={href} target="_blank" rel="noreferrer" className="footer-social-link">
+                  <Icon aria-hidden="true" />
+                  <span>{label}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <div className="footer-legal">
+            <span>© Zebnex Tech Solutions</span>
+            <span className="footer-location">Nairobi, Kenya</span>
+          </div>
+          <div className="footer-page-nav" aria-label="Profile page navigation">
+            {previousPage ? <PageArrow page={previousPage} direction="previous" /> : <span />}
+            <span className="footer-page-count">{String(page.number).padStart(2, "0")} / 16</span>
+            {nextPage ? <PageArrow page={nextPage} direction="next" /> : <span />}
+          </div>
         </div>
       </footer>
+      <Button asChild size="icon" className="whatsapp-float">
+        <a href="https://wa.me/254115339092" target="_blank" rel="noreferrer" aria-label="Chat with Zebnex on WhatsApp" title="Chat with Zebnex on WhatsApp">
+          <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M16 3.5a12.25 12.25 0 0 0-10.5 18.57L4 28l6.1-1.6A12.25 12.25 0 1 0 16 3.5Z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+            <path d="M12.1 10.2c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.7c.2.2 2.5 4 6.2 5.4 3.1 1.2 3.7 1 4.4.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.5-1.2c-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7l-1.1-2.5Z" fill="currentColor" />
+          </svg>
+        </a>
+      </Button>
       <div className="page-progress" aria-hidden="true" />
     </div>
   );
