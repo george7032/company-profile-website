@@ -1,7 +1,7 @@
 export const coverPage = {
   number: 1,
   path: "/",
-  section: "COVER",
+  section: "",
   title: "Zebnex Tech Solutions",
 } as const;
 

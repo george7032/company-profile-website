@@ -102,8 +102,8 @@ function HomePage() {
       <div className="cover-topline">
         <img className="cover-logo" src={profileAssets.logo.url} alt="Zebnex" />
         <div className="cover-edition">
-          <strong>2026</strong>
-          <span>Company profile</span>
+          <strong></strong>
+          <span></span>
         </div>
       </div>
 
@@ -136,7 +136,7 @@ function HomePage() {
         <span>Nairobi, Kenya · Serving clients worldwide</span>
       </div>
       <Link to="/about" className="cover-next-preview">
-        <span><b>03</b> About Zebnex</span>
+        <span>About Zebnex</span>
         <span>Software, data and networking in one team <ArrowRight aria-hidden="true" /></span>
       </Link>
     </main>

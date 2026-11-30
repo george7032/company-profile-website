@@ -127,7 +127,7 @@ export function ProfileFrame({ children }: { children: ReactNode }) {
           </div>
           <div className="footer-page-nav" aria-label="Profile page navigation">
             {previousPage ? <PageArrow page={previousPage} direction="previous" /> : <span />}
-            <span className="footer-page-count">{String(page.number).padStart(2, "0")} / 16</span>
+            <span className="footer-page-count"></span>
             {nextPage ? <PageArrow page={nextPage} direction="next" /> : <span />}
           </div>
         </div>
