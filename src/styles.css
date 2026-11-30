@@ -276,14 +276,6 @@
 .home-contact-actions > a:not(.button) { color: var(--night-muted); font-size: 10px; font-weight: 700; }
 .home-contact-actions > a:not(.button):hover { color: var(--night-foreground); }
 
-.contents-list { border-top: 1px solid var(--border); }
-.contents-row { min-height: 66px; display: grid; grid-template-columns: 72px 1fr 42px; align-items: center; gap: 12px; border-bottom: 1px solid var(--border); transition: background 160ms ease, padding 160ms ease; }
-.contents-row:hover { background: var(--blue-pale); padding-inline: 12px; }
-.contents-number { color: var(--primary); font-size: 13px; font-weight: 800; }
-.contents-title { font-size: 16px; font-weight: 700; }
-.contents-arrow { justify-self: end; color: var(--primary); }
-.contents-arrow svg { width: 18px; height: 18px; }
-
 .about-copy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 4px 0 36px; }
 .about-copy-grid p { margin: 0; color: var(--muted-foreground); font-size: 17px; line-height: 1.75; }
 .feature-grid { display: grid; gap: 16px; }

@@ -125,7 +125,7 @@ function HomePage() {
           <span><b>03</b> Networking</span>
         </div>
         <Button asChild size="lg" className="cover-button">
-          <Link to="/contents">
+          <Link to="/about">
             Explore the profile <ArrowRight aria-hidden="true" />
           </Link>
         </Button>

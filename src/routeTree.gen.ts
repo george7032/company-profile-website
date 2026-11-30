@@ -15,7 +15,6 @@ import { Route as AiAgentsRouteImport } from './routes/ai-agents'
 import { Route as AiAgentsInPracticeRouteImport } from './routes/ai-agents-in-practice'
 import { Route as BeforeAndAfterRouteImport } from './routes/before-and-after'
 import { Route as ContactRouteImport } from './routes/contact'
-import { Route as ContentsRouteImport } from './routes/contents'
 import { Route as HowWeWorkRouteImport } from './routes/how-we-work'
 import { Route as SelectedWorkRouteImport } from './routes/selected-work'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -54,11 +53,6 @@ const BeforeAndAfterRoute = BeforeAndAfterRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContentsRoute = ContentsRouteImport.update({
-  id: '/contents',
-  path: '/contents',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HowWeWorkRoute = HowWeWorkRouteImport.update({
@@ -114,7 +108,6 @@ export interface FileRoutesByFullPath {
   '/ai-agents-in-practice': typeof AiAgentsInPracticeRoute
   '/before-and-after': typeof BeforeAndAfterRoute
   '/contact': typeof ContactRoute
-  '/contents': typeof ContentsRoute
   '/how-we-work': typeof HowWeWorkRoute
   '/selected-work': typeof SelectedWorkRoute
   '/services': typeof ServicesRoute
@@ -132,7 +125,6 @@ export interface FileRoutesByTo {
   '/ai-agents-in-practice': typeof AiAgentsInPracticeRoute
   '/before-and-after': typeof BeforeAndAfterRoute
   '/contact': typeof ContactRoute
-  '/contents': typeof ContentsRoute
   '/how-we-work': typeof HowWeWorkRoute
   '/selected-work': typeof SelectedWorkRoute
   '/services': typeof ServicesRoute
@@ -151,7 +143,6 @@ export interface FileRoutesById {
   '/ai-agents-in-practice': typeof AiAgentsInPracticeRoute
   '/before-and-after': typeof BeforeAndAfterRoute
   '/contact': typeof ContactRoute
-  '/contents': typeof ContentsRoute
   '/how-we-work': typeof HowWeWorkRoute
   '/selected-work': typeof SelectedWorkRoute
   '/services': typeof ServicesRoute
@@ -171,7 +162,6 @@ export interface FileRouteTypes {
     | '/ai-agents-in-practice'
     | '/before-and-after'
     | '/contact'
-    | '/contents'
     | '/how-we-work'
     | '/selected-work'
     | '/services'
@@ -189,7 +179,6 @@ export interface FileRouteTypes {
     | '/ai-agents-in-practice'
     | '/before-and-after'
     | '/contact'
-    | '/contents'
     | '/how-we-work'
     | '/selected-work'
     | '/services'
@@ -207,7 +196,6 @@ export interface FileRouteTypes {
     | '/ai-agents-in-practice'
     | '/before-and-after'
     | '/contact'
-    | '/contents'
     | '/how-we-work'
     | '/selected-work'
     | '/services'
@@ -226,7 +214,6 @@ export interface RootRouteChildren {
   AiAgentsInPracticeRoute: typeof AiAgentsInPracticeRoute
   BeforeAndAfterRoute: typeof BeforeAndAfterRoute
   ContactRoute: typeof ContactRoute
-  ContentsRoute: typeof ContentsRoute
   HowWeWorkRoute: typeof HowWeWorkRoute
   SelectedWorkRoute: typeof SelectedWorkRoute
   ServicesRoute: typeof ServicesRoute
@@ -280,13 +267,6 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contents': {
-      id: '/contents'
-      path: '/contents'
-      fullPath: '/contents'
-      preLoaderRoute: typeof ContentsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/how-we-work': {
@@ -362,7 +342,6 @@ const rootRouteChildren: RootRouteChildren = {
   AiAgentsInPracticeRoute: AiAgentsInPracticeRoute,
   BeforeAndAfterRoute: BeforeAndAfterRoute,
   ContactRoute: ContactRoute,
-  ContentsRoute: ContentsRoute,
   HowWeWorkRoute: HowWeWorkRoute,
   SelectedWorkRoute: SelectedWorkRoute,
   ServicesRoute: ServicesRoute,

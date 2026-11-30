@@ -7,7 +7,6 @@ export const coverPage = {
 
 export const profilePages = [
   coverPage,
-  { number: 2, path: "/contents", section: "CONTENTS", title: "What’s inside." },
   { number: 3, path: "/about", section: "ABOUT ZEBNEX", title: "Software, data and networking in one team." },
   { number: 4, path: "/vision-and-mission", section: "VISION AND MISSION", title: "What we’re working towards." },
   { number: 5, path: "/services", section: "WHAT WE DO", title: "Two ways we help." },

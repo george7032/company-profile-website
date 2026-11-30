@@ -7,7 +7,7 @@ import { coverPage, pageForPath, profilePages, type ProfilePage } from "@/lib/pr
 import { profileAssets } from "@/lib/profile-assets";
 
 const primaryLinks = [
-  { label: "Contents", to: "/contents" },
+  { label: "Home", to: "/" },
   { label: "About", to: "/about" },
   { label: "Services", to: "/services" },
   { label: "Systems", to: "/systems" },
