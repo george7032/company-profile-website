@@ -175,7 +175,6 @@ export function PageIntro({
   return (
     <div className="page-intro">
       <span className="page-watermark" aria-hidden="true">
-        {String(number).padStart(2, "0")}
       </span>
       <p className="eyebrow">{eyebrow}</p>
       <h1 className="page-title">{title}</h1>
