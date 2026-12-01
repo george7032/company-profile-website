@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BarChart3, Code2, Globe, MapPin, Network, Phone, Mail, UserRound } from "lucide-react";
 
-import { ContactItem, FeatureTile, PageIntro } from "@/components/profile-site";
+import { ContactItem, FeatureTile, NumberedStep, PageIntro } from "@/components/profile-site";
 import { profilePageHead } from "@/lib/profile-metadata";
 
 export const Route = createFileRoute("/about")({
@@ -16,7 +16,7 @@ function AboutPage() {
         number={3}
         eyebrow="ABOUT ZEBNEX"
         title="Software, data and networking in one team."
-        lead="We build the systems that run day-to-day operations, and the AI agents that take routine work off your team."
+        lead="We bring software, data and networking together to make everyday work clearer, more connected and easier to manage."
       />
       <div className="about-copy-grid">
         <p>
@@ -40,6 +40,26 @@ function AboutPage() {
           Secure, reliable connectivity so your systems stay available where you work.
         </FeatureTile>
       </div>
+      <section className="detail-block about-approach" aria-labelledby="about-approach-title">
+        <div className="detail-block-heading">
+          <p className="eyebrow">How we think about technology</p>
+          <div>
+            <h2 id="about-approach-title">A useful system starts with the work people need to do.</h2>
+            <p>We focus on the operational process first, then connect the software and information around it.</p>
+          </div>
+        </div>
+        <div className="about-approach-steps">
+          <NumberedStep number="01" title="Understand the workflow">
+            We look at the tasks, records and hand-offs your team manages each day before shaping a solution.
+          </NumberedStep>
+          <NumberedStep number="02" title="Connect the right tools">
+            Websites, management systems, data and networking can work together instead of sitting in separate silos.
+          </NumberedStep>
+          <NumberedStep number="03" title="Support steady improvement">
+            Hosting, staff training, ongoing support and monthly reporting help keep the solution useful after launch.
+          </NumberedStep>
+        </div>
+      </section>
       <section className="company-details" aria-labelledby="company-details-title">
         <p className="eyebrow" id="company-details-title">Company details</p>
         <div className="company-details-grid">
