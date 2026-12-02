@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 Company profile sections are separate TanStack routes; keep shared page framing in `src/components` and visual tokens in `src/styles.css` so every page stays independently navigable and visually consistent.
+
+Public contact inquiries are validated in a shared schema and submitted through a TanStack server function into an insert-only table, keeping visitor writes separate from private message reads.

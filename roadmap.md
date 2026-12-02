@@ -3,6 +3,6 @@
 - [x] Expand service descriptions with the delivery and ongoing support details.
 - [x] Add practical feature detail for Tenant Management and TicketPoint systems.
 - [x] Expand Contact page guidance and keep the named contact consistent.
-- [ ] Add and validate a contact form for inquiries.
-- [ ] Store each inquiry privately in Lovable Cloud.
+- [x] Add and validate a contact form for inquiries.
+- [x] Store each inquiry privately in Lovable Cloud.
 - [ ] Enable email forwarding to the requested Gmail after sender-domain verification.

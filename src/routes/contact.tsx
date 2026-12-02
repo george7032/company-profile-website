@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, Globe, Mail, MapPin, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { ContactInquiryForm } from "@/components/contact-inquiry-form";
 import { ContactItem, PageIntro } from "@/components/profile-site";
 import { profilePageHead } from "@/lib/profile-metadata";
 
@@ -40,6 +41,14 @@ function ContactPage() {
           </Button>
         </aside>
       </div>
+      <section className="contact-form-section" aria-labelledby="contact-form-title">
+        <div className="contact-form-intro">
+          <p className="eyebrow">Send us a message</p>
+          <h2 id="contact-form-title">Tell us what you need.</h2>
+          <p>Share a few details so the team can understand your organization and the work you want to improve.</p>
+        </div>
+        <ContactInquiryForm />
+      </section>
       <section className="detail-block contact-guide" aria-labelledby="contact-guide-title">
         <div className="detail-block-heading">
           <p className="eyebrow">A useful first conversation</p>
